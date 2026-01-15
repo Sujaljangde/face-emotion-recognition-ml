@@ -1,0 +1,22 @@
+*.download
+*.js
+*.css
+*.html
+__pycache__/
+.ipynb_checkpoints/
+
+# Archives / junk
+*.zip
+*.gz
+*.7z
+*.bz2
+tempCodeRunnerFile.py
+
+# Python / Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+
+# ML models (ignore for now)
+emotiondetector.h5
+facialemotionmodel.h5
+emotiondetector.keras
